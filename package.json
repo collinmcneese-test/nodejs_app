@@ -22,8 +22,8 @@
     "express": "^5.3.0"
   },
   "devDependencies": {
-    "cspell": "^10.5.1",
-    "eslint": "^10.15.0",
+    "cspell": "^10.6.0",
+    "eslint": "^10.16.0",
     "eslint-config-strongloop": "^2.1.0"
   }
 }
